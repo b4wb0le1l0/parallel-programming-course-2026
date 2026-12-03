@@ -1,0 +1,4 @@
+impl lab3.StudentAggregator, 5000 search templates, deadline 300 ms, 6 s + 2 s warm-up per rate, options {stats=1}
+mean call ms=78.24, gate wait ms per call=0.00, expired at gate=0
+   rate       n    p50ms    p99ms    maxms  late% partial% answered%  wrong  orphans  LIMIT  req/srch  threads   rssMB
+     25     150    238.9    294.1    296.4   0.00    26.00     99.12      0        0      0      37.6       32       0   HOLDS

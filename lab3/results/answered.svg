@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 335">
+<rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" font-size="12">
+<text x="10" y="18" text-anchor="start">Keys answered (%)</text>
+<path d="M56 254.0h525" stroke="#ddd"/>
+<text x="51" y="258.0" text-anchor="end">80.0</text>
+<path d="M56 203.0h525" stroke="#ddd"/>
+<text x="51" y="207.0" text-anchor="end">85.0</text>
+<path d="M56 152.0h525" stroke="#ddd"/>
+<text x="51" y="156.0" text-anchor="end">90.0</text>
+<path d="M56 101.0h525" stroke="#ddd"/>
+<text x="51" y="105.0" text-anchor="end">95.0</text>
+<path d="M56 50.0h525" stroke="#ddd"/>
+<text x="51" y="54.0" text-anchor="end">100.0</text>
+<text x="64.0" y="273" text-anchor="middle">25</text>
+<text x="188.99999999999997" y="273" text-anchor="middle">50</text>
+<text x="313.99999999999994" y="273" text-anchor="middle">100</text>
+<text x="438.99999999999994" y="273" text-anchor="middle">200</text>
+<text x="564.0" y="273" text-anchor="middle">400</text>
+<text x="316" y="295" text-anchor="middle">Searches per second</text>
+<text x="90" y="322" text-anchor="middle">blocking128</text>
+<circle cx="29" cy="318" r="4" fill="#2563aa"/>
+<polyline points="64.0,59.384000000000015 188.99999999999997,214.93400000000003" fill="none" stroke="#2563aa" stroke-width="2" />
+<circle cx="64.0" cy="59.384000000000015" r="3" fill="#2563aa"/>
+<circle cx="188.99999999999997" cy="214.93400000000003" r="3" fill="#2563aa"/>
+<text x="260" y="322" text-anchor="middle">blocking256</text>
+<circle cx="199" cy="318" r="4" fill="#bd561a"/>
+<polyline points="64.0,59.078 188.99999999999997,56.63000000000005 313.99999999999994,191.78000000000006" fill="none" stroke="#bd561a" stroke-width="2" />
+<circle cx="64.0" cy="59.078" r="3" fill="#bd561a"/>
+<circle cx="188.99999999999997" cy="56.63000000000005" r="3" fill="#bd561a"/>
+<circle cx="313.99999999999994" cy="191.78000000000006" r="3" fill="#bd561a"/>
+<text x="430" y="322" text-anchor="middle">virtual</text>
+<circle cx="369" cy="318" r="4" fill="#36825b"/>
+<polyline points="64.0,56.936000000000064 188.99999999999997,58.05800000000005 313.99999999999994,57.85399999999996 438.99999999999994,57.343999999999994 564.0,91.71800000000002" fill="none" stroke="#36825b" stroke-width="2" />
+<circle cx="64.0" cy="56.936000000000064" r="3" fill="#36825b"/>
+<circle cx="188.99999999999997" cy="58.05800000000005" r="3" fill="#36825b"/>
+<circle cx="313.99999999999994" cy="57.85399999999996" r="3" fill="#36825b"/>
+<circle cx="438.99999999999994" cy="57.343999999999994" r="3" fill="#36825b"/>
+<circle cx="564.0" cy="91.71800000000002" r="3" fill="#36825b"/>
+</g></svg>

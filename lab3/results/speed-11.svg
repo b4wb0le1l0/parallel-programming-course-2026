@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 335">
+<rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" font-size="12">
+<text x="10" y="18" text-anchor="start">Speedup</text>
+<path d="M56 254.0h525" stroke="#ddd"/>
+<text x="51" y="258.0" text-anchor="end">0.0</text>
+<path d="M56 203.0h525" stroke="#ddd"/>
+<text x="51" y="207.0" text-anchor="end">7.4</text>
+<path d="M56 152.0h525" stroke="#ddd"/>
+<text x="51" y="156.0" text-anchor="end">14.8</text>
+<path d="M56 101.0h525" stroke="#ddd"/>
+<text x="51" y="105.0" text-anchor="end">22.3</text>
+<path d="M56 50.0h525" stroke="#ddd"/>
+<text x="51" y="54.0" text-anchor="end">29.7</text>
+<text x="64.0" y="273" text-anchor="middle">1</text>
+<text x="168.00729883825474" y="273" text-anchor="middle">2</text>
+<text x="272.0145976765095" y="273" text-anchor="middle">4</text>
+<text x="376.0218965147642" y="273" text-anchor="middle">8</text>
+<text x="459.9927011617453" y="273" text-anchor="middle">14</text>
+<text x="564.0" y="273" text-anchor="middle">28</text>
+<text x="316" y="295" text-anchor="middle">Threads</text>
+<text x="90" y="322" text-anchor="middle">static</text>
+<circle cx="29" cy="318" r="4" fill="#2563aa"/>
+<polyline points="64.0,248.0276958053225 168.00729883825474,242.1161898675893 272.0145976765095,232.68733153638814 376.0218965147642,216.76164893491494 459.9927011617453,212.63979864367562 564.0,222.39047814140545" fill="none" stroke="#2563aa" stroke-width="2" />
+<circle cx="64.0" cy="248.0276958053225" r="3" fill="#2563aa"/>
+<circle cx="168.00729883825474" cy="242.1161898675893" r="3" fill="#2563aa"/>
+<circle cx="272.0145976765095" cy="232.68733153638814" r="3" fill="#2563aa"/>
+<circle cx="376.0218965147642" cy="216.76164893491494" r="3" fill="#2563aa"/>
+<circle cx="459.9927011617453" cy="212.63979864367562" r="3" fill="#2563aa"/>
+<circle cx="564.0" cy="222.39047814140545" r="3" fill="#2563aa"/>
+<text x="260" y="322" text-anchor="middle">dynamic</text>
+<circle cx="199" cy="318" r="4" fill="#bd561a"/>
+<polyline points="64.0,246.94720063963703 168.00729883825474,240.62494554990724 272.0145976765095,226.25605551673897 376.0218965147642,206.8553502419381 459.9927011617453,193.04975187041842 564.0,187.64187474699605" fill="none" stroke="#bd561a" stroke-width="2" />
+<circle cx="64.0" cy="246.94720063963703" r="3" fill="#bd561a"/>
+<circle cx="168.00729883825474" cy="240.62494554990724" r="3" fill="#bd561a"/>
+<circle cx="272.0145976765095" cy="226.25605551673897" r="3" fill="#bd561a"/>
+<circle cx="376.0218965147642" cy="206.8553502419381" r="3" fill="#bd561a"/>
+<circle cx="459.9927011617453" cy="193.04975187041842" r="3" fill="#bd561a"/>
+<circle cx="564.0" cy="187.64187474699605" r="3" fill="#bd561a"/>
+<text x="430" y="322" text-anchor="middle">Ideal</text>
+<circle cx="369" cy="318" r="4" fill="#36825b"/>
+<polyline points="64.0,247.1266846361186 168.00729883825474,240.2533692722372 272.0145976765095,226.5067385444744 376.0218965147642,199.01347708894878 459.9927011617453,157.77358490566036 564.0,61.54716981132074" fill="none" stroke="#36825b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="64.0" cy="247.1266846361186" r="3" fill="#36825b"/>
+<circle cx="168.00729883825474" cy="240.2533692722372" r="3" fill="#36825b"/>
+<circle cx="272.0145976765095" cy="226.5067385444744" r="3" fill="#36825b"/>
+<circle cx="376.0218965147642" cy="199.01347708894878" r="3" fill="#36825b"/>
+<circle cx="459.9927011617453" cy="157.77358490566036" r="3" fill="#36825b"/>
+<circle cx="564.0" cy="61.54716981132074" r="3" fill="#36825b"/>
+</g></svg>

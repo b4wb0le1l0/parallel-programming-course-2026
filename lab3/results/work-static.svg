@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 335">
+<rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" font-size="12">
+<text x="10" y="18" text-anchor="start">Routes counted (millions)</text>
+<path d="M56 254.0h525" stroke="#ddd"/>
+<text x="51" y="258.0" text-anchor="end">0.0</text>
+<path d="M56 203.0h525" stroke="#ddd"/>
+<text x="51" y="207.0" text-anchor="end">16.0</text>
+<path d="M56 152.0h525" stroke="#ddd"/>
+<text x="51" y="156.0" text-anchor="end">32.1</text>
+<path d="M56 101.00000000000003h525" stroke="#ddd"/>
+<text x="51" y="105.00000000000003" text-anchor="end">48.1</text>
+<path d="M56 50.0h525" stroke="#ddd"/>
+<text x="51" y="54.0" text-anchor="end">64.1</text>
+<text x="64.0" y="273" text-anchor="middle">1</text>
+<text x="102.46153846153845" y="273" text-anchor="middle">2</text>
+<text x="140.9230769230769" y="273" text-anchor="middle">3</text>
+<text x="179.3846153846154" y="273" text-anchor="middle">4</text>
+<text x="217.84615384615384" y="273" text-anchor="middle">5</text>
+<text x="256.3076923076923" y="273" text-anchor="middle">6</text>
+<text x="294.7692307692308" y="273" text-anchor="middle">7</text>
+<text x="333.2307692307692" y="273" text-anchor="middle">8</text>
+<text x="371.6923076923077" y="273" text-anchor="middle">9</text>
+<text x="410.15384615384613" y="273" text-anchor="middle">10</text>
+<text x="448.61538461538464" y="273" text-anchor="middle">11</text>
+<text x="487.0769230769231" y="273" text-anchor="middle">12</text>
+<text x="525.5384615384615" y="273" text-anchor="middle">13</text>
+<text x="564.0" y="273" text-anchor="middle">14</text>
+<text x="316" y="295" text-anchor="middle">Worker</text>
+<text x="90" y="322" text-anchor="middle">static chunk 1</text>
+<circle cx="29" cy="318" r="4" fill="#2563aa"/>
+<rect x="56.0" y="227.2141391103056" width="16" height="26.78586088969439" fill="#2563aa"/>
+<rect x="94.46153846153845" y="202.85650507222635" width="16" height="51.143494927773645" fill="#2563aa"/>
+<rect x="132.9230769230769" y="192.59817270703252" width="16" height="61.40182729296748" fill="#2563aa"/>
+<rect x="171.3846153846154" y="218.23560811084167" width="16" height="35.76439188915833" fill="#2563aa"/>
+<rect x="209.84615384615384" y="148.79296043114778" width="16" height="105.20703956885222" fill="#2563aa"/>
+<rect x="248.30769230769232" y="200.6857171722963" width="16" height="53.31428282770369" fill="#2563aa"/>
+<rect x="286.7692307692308" y="222.47871562726147" width="16" height="31.521284372738535" fill="#2563aa"/>
+<rect x="325.2307692307692" y="212.66311196021223" width="16" height="41.336888039787766" fill="#2563aa"/>
+<rect x="363.6923076923077" y="202.81569825290325" width="16" height="51.184301747096754" fill="#2563aa"/>
+<rect x="402.15384615384613" y="178.26658043412255" width="16" height="75.73341956587745" fill="#2563aa"/>
+<rect x="440.61538461538464" y="228.91530977721" width="16" height="25.084690222789988" fill="#2563aa"/>
+<rect x="479.0769230769231" y="186.22172781512887" width="16" height="67.77827218487113" fill="#2563aa"/>
+<rect x="517.5384615384615" y="219.58131374640067" width="16" height="34.41868625359933" fill="#2563aa"/>
+<rect x="556.0" y="197.915183237782" width="16" height="56.084816762218" fill="#2563aa"/>
+</g></svg>
